@@ -134,7 +134,7 @@ A story is done when it works offline where applicable, has automated tests for 
 
 1. Should API mode be MVP, or is in-browser AI sufficient to ship AI without CORS/token risk?
 2. Default retention for "temporary" sessions: 30 days? Prompt-on-close? Never auto-delete (recommended)?
-3. Should off-scope items be included in the Markdown export by default? (Current decision: yes, in a separate section.)
+3. Should off-scope items be included in the Markdown export by default? (Current decision: yes, in the requirements table with `Scope=off` and a reason.)
 4. Do we need a minimal WebRTC/CRDT co-editing mode later, or is file-based collaboration enough?
 5. Is a generated-story section part of the canonical schema, or an optional appendix? (Current decision: optional canonical section.)
 
